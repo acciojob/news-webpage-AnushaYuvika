@@ -1,1 +1,42 @@
 /*  your css code here. If applicable */
+.header {
+	background-color: black;
+	color: white;
+	padding: 10px;
+	text-align: center;
+}
+
+.container {
+	display: flex;
+	justify-content: space-evenly;
+	width: 100%;
+}
+
+.pictorial-news-section img{
+	width: 60%;
+}
+
+.latest-news-section {
+	width: 1000px;
+	height: 200px;
+	margin: 20px;
+	text-align: center;
+}
+
+.article {
+	width: 1800px;
+	height: 300px;
+	margin: 20px;
+	text-align: center;
+}
+
+.article p {
+	padding: 10px;
+}
+
+.pictorial-news-section {
+	width: 1800px;
+	height: 400px;
+	margin-top: 20px;
+	text-align: center;
+}
